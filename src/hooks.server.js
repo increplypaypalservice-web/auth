@@ -1,4 +1,4 @@
-import { TELEGRAM_BOT_TOKEN, VERCEL_PRODUCTION_URL } from '$env/static/private';
+import { TELEGRAM_BOT_TOKEN, PRODUCTION_URL } from '$env/static/private';
 
 // Flag to track execution state across function cycles
 let isWebhookRegistered = false;
@@ -11,9 +11,9 @@ export async function handle({ event, resolve }) {
     isWebhookRegistered = true; // Flips immediately to prevent racing conditions
 
     // Ensure the Vercel URL is cleanly formatted without trailing slashes
-    const cleanBaseUrl = VERCEL_PRODUCTION_URL.endsWith('/') 
-      ? VERCEL_PRODUCTION_URL.slice(0, -1) 
-      : VERCEL_PRODUCTION_URL;
+    const cleanBaseUrl = PRODUCTION_URL.endsWith('/') 
+      ? PRODUCTION_URL.slice(0, -1) 
+      : PRODUCTION_URL;
       
     const productionWebhookUrl = `${cleanBaseUrl}/api/webhook`;
 
