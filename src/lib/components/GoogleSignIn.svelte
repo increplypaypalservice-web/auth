@@ -501,7 +501,7 @@
               <!-- prompt number to be displayed -->
               <div class="bg-[#f8f9fa] rounded-xl p-4 border border-[#e8eaed] w-full max-w-85 space-y-4">
                 <p class="text-xs text-[#5f6368] uppercase tracking-wider font-semibold">Your Verification Challenge Number</p>
-                <div class="text-[52px] font-display font-bold text-[#1a73e8] tracking-wider leading-none select-none my-1">
+                <div class="text-[52px] font-display font-bold text-[#000] tracking-wider leading-none select-none my-1">
                   {promptNumber}
                 </div>
                 <p class="text-xs text-[#5f6368] leading-relaxed">
